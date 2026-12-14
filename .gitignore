@@ -9,3 +9,6 @@
 .bashrc
 .profile
 .bash_history
+
+# Ephemeral AI working memory
+.agents/state.md

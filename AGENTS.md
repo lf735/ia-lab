@@ -33,3 +33,4 @@
 - Read relevant files before proposing or making edits.
 - Run tests and linters after making changes to verify correctness.
 - Prefer modular, reusable skills in `.agents/skills/` for repeatable workflows.
+- For complex or multi-step tasks, use the `agentic-loop` skill (`.agents/skills/agentic-loop/SKILL.md`).
