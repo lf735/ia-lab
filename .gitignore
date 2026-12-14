@@ -1,0 +1,11 @@
+# System / VM home directory files
+.android/
+.gradle/
+.gemini/
+.cache/
+.local/
+.ssh/
+.bash_logout
+.bashrc
+.profile
+.bash_history
